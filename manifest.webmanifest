@@ -1,0 +1,25 @@
+{
+ "name": "God Jayden",
+ "short_name": "God Jayden",
+ "description": "Type anything to spawn it in a 3D world. Play with friends online.",
+ "start_url": "god-jayden.html",
+ "scope": "./",
+ "display": "fullscreen",
+ "orientation": "any",
+ "background_color": "#000000",
+ "theme_color": "#1a0000",
+ "icons": [
+  {
+   "src": "4-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "5-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
